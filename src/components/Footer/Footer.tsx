@@ -30,6 +30,7 @@ const Footer: React.FC = () => {
                     href="tel:+971506733899"
                     aria-label="Hamza Al Sheikh phone number"
                     target="_blank"
+                    rel="noopener noreferrer"
                   >
                     +971 50 673 3899
                   </a>
@@ -41,6 +42,7 @@ const Footer: React.FC = () => {
                     href="mailto:hamzash863@gmail.com"
                     aria-label="Hamza Al Sheikh email"
                     target="_blank"
+                    rel="noopener noreferrer"
                   >
                     hamzash863@gmail.com
                   </a>
@@ -52,6 +54,7 @@ const Footer: React.FC = () => {
                     href="https://www.linkedin.com/in/hamza-al-sheikh"
                     aria-label="Hamza Al Sheikh linkedin account"
                     target="_blank"
+                    rel="noopener noreferrer"
                   >
                     LinkedIn
                   </a>

@@ -21,34 +21,20 @@ const About: FC = () => {
         </div>
         <div className="col-span-2">
           <h2 className="text-gradient inline-block mb-2">About Me</h2>
+          <p className="mb-4">
+            I'm a Senior Full-Stack Mobile Engineer based in Dubai, with a
+            degree in Computer Engineering. I've been coding since I was 16 and
+            have spent 6+ years building mobile and web products for companies
+            in the UK, Turkey and Germany.
+          </p>
+          <p className="mb-4">
+            I specialize in React Native with native Swift and Kotlin. I've led
+            work on offline-first architecture, AES-256 encryption, custom
+            native modules and serverless backends.
+          </p>
           <p>
-            Hello! I'm Hamza Al Sheikh, a Senior Full-Stack Mobile Engineer based in Dubai, UAE,
-            with a degree in Computer Engineering. What began as a passion for
-            coding at age 16 has evolved into a fulfilling career building
-            impactful solutions.
-            <br />
-            Over the past 6+ years, I've specialized in mobile development with
-            a strong focus on React Native and cross-platform applications. Since 2023, I've expanded into full-stack development, working
-            remotely with international companies across the UK, Turkey, and
-            Germany.
-            <br />
-            Working across international teams has strengthened my ability to
-            collaborate across time zones and cultures. I've led challenging
-            projects from offline-first architectures and AES-256 encryption to
-            custom native modules and serverless backends. Beyond coding, I'm
-            passionate about mentoring developers and believe great software is
-            built by great teams.
-            <br />
-            My toolkit spans JavaScript, TypeScript, React, React Native,
-            Node.js, Express.js, SQL, and AWS, but I focus on thoughtful
-            architecture, clean code, and building secure, scalable solutions.
-            What drives me is solving complex problems and creating applications
-            that people truly rely on.
-            <br />
-            I'm always open to new opportunities and conversations about
-            technology or interesting projects. Whether it's a potential
-            collaboration, technical discussion, or just exchanging ideas, feel
-            free to reach out!
+            I enjoy mentoring developers and I'm always open to interesting
+            projects and technical conversations.
           </p>
         </div>
 

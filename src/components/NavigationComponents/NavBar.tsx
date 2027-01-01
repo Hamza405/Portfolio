@@ -3,20 +3,22 @@ import Link from "next/link";
 import { AiOutlineMenu } from "react-icons/ai";
 import SideBar from "./SideBar";
 
+const links = [
+  { name: "Home", href: "/" },
+  { name: "About", href: "/#about" },
+  { name: "Projects", href: "/#projects" },
+  { name: "Skills", href: "/#skills" },
+  { name: "Writing", href: "/#writing" },
+];
+
 const NavBar: FC = () => {
   const [sideBar, setSideBar] = useState(false);
   const [shadow, setShadow] = useState(false);
 
-  const handleShadow = () => {
-    if (window.scrollY > 90) {
-      setShadow(true);
-    } else {
-      setShadow(false);
-    }
-  };
-
   useEffect(() => {
+    const handleShadow = () => setShadow(window.scrollY > 90);
     window.addEventListener("scroll", handleShadow);
+    return () => window.removeEventListener("scroll", handleShadow);
   }, []);
 
   const openSideBarHandler = () => {
@@ -42,41 +44,16 @@ const NavBar: FC = () => {
           />
         </a>
         <ul className="hidden md:flex">
-          <Link href="/">
-            <div className="cursor-pointer ml-10">
-              <li className="m-auto text-md lg:text-xl uppercase hover:text-gradient">
-                Home
-              </li>
-            </div>
-          </Link>
-          <Link href="/#about">
-            <div className="cursor-pointer ml-10">
-              <li className="m-auto text-md lg:text-xl uppercase hover:text-gradient">
-                About
-              </li>
-            </div>
-          </Link>
-          <Link href="/#projects">
-            <div className="cursor-pointer ml-10">
-              <li className="m-auto text-md lg:text-xl uppercase hover:text-gradient">
-                Projects
-              </li>
-            </div>
-          </Link>
-          <Link href="/#skills">
-            <div className="cursor-pointer ml-10">
-              <li className="m-auto text-md lg:text-xl uppercase hover:text-gradient">
-                Skills
-              </li>
-            </div>
-          </Link>
-          <Link href="/#writing">
-            <div className="cursor-pointer ml-10">
-              <li className="m-auto text-md lg:text-xl uppercase hover:text-gradient">
-                Writing
-              </li>
-            </div>
-          </Link>
+          {links.map((link) => (
+            <li key={link.name} className="ml-10">
+              <Link
+                href={link.href}
+                className="text-md lg:text-xl uppercase hover:text-gradient"
+              >
+                {link.name}
+              </Link>
+            </li>
+          ))}
         </ul>
         <div className="md:hidden" onClick={openSideBarHandler}>
           <AiOutlineMenu size={25} />

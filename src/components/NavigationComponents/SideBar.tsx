@@ -98,6 +98,7 @@ const SideBar: FC<{ isOpen: boolean; onClose: () => void }> = ({
                 href="mailto:hamzash863@gmail.com"
                 aria-label="Hamza Al Sheikh email"
                 target="_blank"
+                rel="noopener noreferrer"
               >
                 <AiFillMail size={25} />
               </a>
@@ -107,6 +108,7 @@ const SideBar: FC<{ isOpen: boolean; onClose: () => void }> = ({
                 href="https://www.linkedin.com/in/hamza-al-sheikh"
                 aria-label="Hamza Al Sheikh linkedin account"
                 target="_blank"
+                rel="noopener noreferrer"
               >
                 <AiFillLinkedin size={25} />
               </a>
@@ -116,6 +118,7 @@ const SideBar: FC<{ isOpen: boolean; onClose: () => void }> = ({
                 href="https://telegram.me/Hamza_Al_Sheikh"
                 aria-label="Hamza Al Sheikh telegram"
                 target="_blank"
+                rel="noopener noreferrer"
               >
                 <AiFillMessage size={25} />
               </a>
@@ -125,6 +128,7 @@ const SideBar: FC<{ isOpen: boolean; onClose: () => void }> = ({
                 href="https://wa.me/+971506733899"
                 aria-label="Hamza Al Sheikh whatsapp"
                 target="_blank"
+                rel="noopener noreferrer"
               >
                 <AiOutlineWhatsApp size={25} />
               </a>
