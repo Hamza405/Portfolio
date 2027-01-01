@@ -5,6 +5,7 @@ import {
   AiOutlineClose,
   AiFillMail,
   AiFillMessage,
+  AiFillLinkedin,
   AiOutlineWhatsApp,
 } from "react-icons/ai";
 
@@ -87,11 +88,20 @@ const SideBar: FC<{ isOpen: boolean; onClose: () => void }> = ({
           <div className="py-4 flex justify-around m-auto items-center md:w-[80%]">
             <div className="rounded-full shadow-lg shadow-gray-400 cursor-pointer hover:scale-110 ease-in duration-300 p-2 ">
               <a
-                href="mailto: hamzash863@gmail.com"
+                href="mailto:hamzash863@gmail.com"
                 aria-label="Hamza Al Sheikh email"
                 target="_blank"
               >
                 <AiFillMail size={25} />
+              </a>
+            </div>
+            <div className="rounded-full shadow-lg shadow-gray-400 cursor-pointer hover:scale-110 ease-in duration-300 p-2 ">
+              <a
+                href="https://www.linkedin.com/in/hamza-al-sheikh"
+                aria-label="Hamza Al Sheikh linkedin account"
+                target="_blank"
+              >
+                <AiFillLinkedin size={25} />
               </a>
             </div>
             <div className="rounded-full shadow-lg shadow-gray-400 cursor-pointer hover:scale-110 ease-in duration-300 p-2 ">
@@ -105,7 +115,7 @@ const SideBar: FC<{ isOpen: boolean; onClose: () => void }> = ({
             </div>
             <div className="rounded-full shadow-lg shadow-gray-400 cursor-pointer hover:scale-110 ease-in duration-300 p-2 ">
               <a
-                href="https://wa.me/+963932012299"
+                href="https://wa.me/+971506733899"
                 aria-label="Hamza Al Sheikh whatsapp"
                 target="_blank"
               >

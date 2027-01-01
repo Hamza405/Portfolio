@@ -18,7 +18,7 @@ const highlightsData = [
     icon: "💾",
     title: "Offline-First Architecture",
     description:
-      "Designed SQLite-based data persistence ensuring 100% app functionality without internet, with conflict resolution and optimistic sync when online.",
+      "Designed SQLite-based data persistence that keeps the app usable offline, with conflict resolution and optimistic sync when online.",
   },
   {
     icon: "☁️",

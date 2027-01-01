@@ -11,7 +11,7 @@ const Footer: React.FC = () => {
           <div className="flex-1">
             <h3 className="text-2xl font-bold mb-2">Hamza AlSheikh</h3>
             <p className="text-gray-300">
-              Software Engineer with +5 years of experience specializing in
+              Senior Full-Stack Mobile Engineer with 6+ years of experience specializing in
               front-end and mobile development, with full-stack capabilities.
               Experienced in building cross-platform mobile and web
               applications, optimizing performance, and mentoring development
@@ -50,7 +50,7 @@ const Footer: React.FC = () => {
                   <a
                     className="ml-2"
                     href="https://www.linkedin.com/in/hamza-al-sheikh"
-                    aria-label="Hamza Al Sheikh email"
+                    aria-label="Hamza Al Sheikh linkedin account"
                     target="_blank"
                   >
                     LinkedIn

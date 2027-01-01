@@ -29,9 +29,7 @@ const Main: FC = () => {
           </a>
         </div> */}
         <p className="py-4 text-md w-[70%]">
-          +5 years of experience in front-end and mobile development, with
-          full-stack capabilities. Skilled in building cross-platform
-          applications
+          6+ years of experience building mobile and full-stack applications, specializing in React Native, TypeScript and native iOS/Android.
         </p>
         <div className="py-4 mt-4 w-full flex justify-around m-auto items-center max-w-[80%] sm:max-w-[60%]">
           <SocialContainer>
@@ -54,7 +52,7 @@ const Main: FC = () => {
           </SocialContainer>
           <SocialContainer>
             <a
-              href="mailto: hamzash863@gmail.com"
+              href="mailto:hamzash863@gmail.com"
               aria-label="Hamza Al Sheikh email"
               target="_blank"
             >
