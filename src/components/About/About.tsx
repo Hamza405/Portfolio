@@ -22,14 +22,13 @@ const About: FC = () => {
         <div className="col-span-2">
           <h2 className="text-gradient inline-block mb-2">About Me</h2>
           <p>
-            Hello! I'm Hamza Al Sheikh, a Software Engineer based in Dubai, UAE,
+            Hello! I'm Hamza Al Sheikh, a Senior Full-Stack Mobile Engineer based in Dubai, UAE,
             with a degree in Computer Engineering. What began as a passion for
             coding at age 16 has evolved into a fulfilling career building
             impactful solutions.
             <br />
-            Over the past 5+ years, I've specialized in mobile development with
-            a strong focus on React Native and cross-platform applications. For
-            the last 3 years, I've expanded into full-stack development, working
+            Over the past 6+ years, I've specialized in mobile development with
+            a strong focus on React Native and cross-platform applications. Since 2023, I've expanded into full-stack development, working
             remotely with international companies across the UK, Turkey, and
             Germany.
             <br />

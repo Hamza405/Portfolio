@@ -3,7 +3,7 @@ import { FC } from "react";
 
 const siteName = "Hamza Al Sheikh's website";
 const description =
-  "Welcome to Hamza Al SHeikh's Portfolio - Discover my journey as a Software Engineer, my skills, projects, and more.";
+  "Welcome to Hamza Al Sheikh's Portfolio - Discover my journey as a Senior Full-Stack Mobile Engineer, my skills, projects, and more.";
 const keywords =
   "Hamza Al Sheikh, Hamza Alsheikh, Hamza Al-Sheikh, Full Stack Developer, Front End Developer, Web Development, Mobile Development, Front End Development, Software Engineer";
 
