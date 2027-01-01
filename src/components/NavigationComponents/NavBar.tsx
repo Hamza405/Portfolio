@@ -56,6 +56,13 @@ const NavBar: FC = () => {
               </li>
             </div>
           </Link>
+          <Link href="/#projects">
+            <div className="cursor-pointer ml-10">
+              <li className="m-auto text-md lg:text-xl uppercase hover:text-gradient">
+                Projects
+              </li>
+            </div>
+          </Link>
           <Link href="/#skills">
             <div className="cursor-pointer ml-10">
               <li className="m-auto text-md lg:text-xl uppercase hover:text-gradient">

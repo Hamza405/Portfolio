@@ -31,6 +31,13 @@ const SideBar: FC<{ isOpen: boolean; onClose: () => void }> = ({
       },
     },
     {
+      name: "projects",
+      onClick: () => {
+        onClose();
+        router.push("/#projects");
+      },
+    },
+    {
       name: "skills",
       onClick: () => {
         onClose();
