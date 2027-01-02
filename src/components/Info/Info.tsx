@@ -13,7 +13,7 @@ const workData = [
       "React.js • Redux • Angular • Next.js • Tailwind CSS • Material UI",
   },
   {
-    title: "Backend, Cloud & Security",
+    title: "Backend & Cloud & Security",
     technologies:
       "Node.js • Express.js • REST APIs • WebSockets • PostgreSQL • Supabase • DynamoDB • AWS (Lambda, API Gateway, Cognito, Amplify) • Firebase • ECC • AES-256 • Key management",
   },
