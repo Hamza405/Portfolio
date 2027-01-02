@@ -10,14 +10,7 @@ const Footer: React.FC = () => {
         <div className="flex flex-col md:flex-row gap-8 justify-around py-4">
           <div className="flex-1">
             <h3 className="text-2xl font-bold mb-2">Hamza AlSheikh</h3>
-            <p className="text-gray-300">
-              Senior Full-Stack Mobile Engineer with 6+ years of experience specializing in
-              front-end and mobile development, with full-stack capabilities.
-              Experienced in building cross-platform mobile and web
-              applications, optimizing performance, and mentoring development
-              teams. Focused on delivering scalable, secure solutions through
-              thoughtful architecture.
-            </p>
+            <p className="text-gray-300">Senior Full-Stack Mobile Engineer</p>
           </div>
           <div className="flex-1 flex flex-col items-center">
             <div>

@@ -22,19 +22,14 @@ const About: FC = () => {
         <div className="col-span-2">
           <h2 className="text-gradient inline-block mb-2">About Me</h2>
           <p className="mb-4">
-            I'm a Senior Full-Stack Mobile Engineer based in Dubai, with a
-            degree in Computer Engineering. I've been coding since I was 16 and
-            have spent 6+ years building mobile and web products for companies
-            in the UK, Turkey and Germany.
-          </p>
-          <p className="mb-4">
-            I specialize in React Native with native Swift and Kotlin. I've led
-            work on offline-first architecture, AES-256 encryption, custom
-            native modules and serverless backends.
+            I'm based in Dubai and hold a degree in Computer Engineering. I've
+            been coding since I was 16, and I've worked remotely with teams in
+            the UK, Turkey and Germany.
           </p>
           <p>
-            I enjoy mentoring developers and I'm always open to interesting
-            projects and technical conversations.
+            I care about clean architecture and apps people can rely on. I enjoy
+            mentoring developers and I'm always open to interesting projects and
+            technical conversations.
           </p>
         </div>
 

@@ -3,22 +3,24 @@ import WorkWithCard from "./WorkWithCard";
 
 const workData = [
   {
-    title: "Mobile Development",
+    title: "Mobile",
     technologies:
-      "React Native • TypeScript • Redux • Native Modules (Swift/Kotlin) • SQLite",
+      "React Native • TypeScript • Swift • Kotlin • Flutter • Dart • Offline-first architecture • SQLite • Performance optimization • App Store and Google Play releases",
   },
   {
-    title: "Backend & Cloud",
+    title: "Frontend",
     technologies:
-      "Node.js • Express.js • AWS Lambda • DynamoDB • Cognito • REST APIs",
+      "React.js • Redux • Angular • Next.js • Tailwind CSS • Material UI",
   },
   {
-    title: "Web Development",
-    technologies: "React.js • Next.js • TailwindCSS • Material UI • Angular",
+    title: "Backend, Cloud & Security",
+    technologies:
+      "Node.js • Express.js • REST APIs • WebSockets • PostgreSQL • Supabase • DynamoDB • AWS (Lambda, API Gateway, Cognito, Amplify) • Firebase • ECC • AES-256 • Key management",
   },
   {
-    title: "Additional Technologies",
-    technologies: "MongoDB • SQL • Firebase • Flutter • Dart • Git",
+    title: "DevOps",
+    technologies:
+      "Git • GitHub Actions • CI/CD • App Store Connect • Google Play Console",
   },
 ];
 
@@ -29,7 +31,7 @@ const Info: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="">
             <h2 className=" text-gradient inline-block  mb-4">
-              What I Work With
+              Skills
             </h2>
             {workData.map((item, index) => (
               <WorkWithCard

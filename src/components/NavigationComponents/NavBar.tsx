@@ -6,7 +6,7 @@ import SideBar from "./SideBar";
 const links = [
   { name: "Home", href: "/" },
   { name: "About", href: "/#about" },
-  { name: "Projects", href: "/#projects" },
+  { name: "Experience", href: "/#experience" },
   { name: "Skills", href: "/#skills" },
   { name: "Writing", href: "/#writing" },
 ];
