@@ -31,10 +31,10 @@ const SideBar: FC<{ isOpen: boolean; onClose: () => void }> = ({
       },
     },
     {
-      name: "projects",
+      name: "experience",
       onClick: () => {
         onClose();
-        router.push("/#projects");
+        router.push("/#experience");
       },
     },
     {

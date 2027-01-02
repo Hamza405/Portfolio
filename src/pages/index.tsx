@@ -1,9 +1,9 @@
 import { FC } from "react";
 import Main from "@/components/Main/Main";
 import About from "@/components/About/About";
-import Projects from "@/components/Projects/Projects";
+import Experience from "@/components/Experience/Experience";
+import SideVenture from "@/components/SideVenture/SideVenture";
 import Info from "@/components/Info/Info";
-import Highlight from "@/components/Highlights/Highlights";
 import Blog from "@/components/Blog/Blog";
 
 const Home: FC = () => {
@@ -11,9 +11,9 @@ const Home: FC = () => {
     <>
       <Main />
       <About />
-      <Projects />
+      <Experience />
+      <SideVenture />
       <Info />
-      <Highlight />
       <Blog />
     </>
   );
