@@ -20,6 +20,7 @@ const Main: FC = () => {
         <p className="py-4 text-md w-[70%]">
           6+ years of experience building mobile and full-stack applications, specializing in React Native, TypeScript and native iOS/Android.
         </p>
+        {/* Resume button hidden for now
         <a
           href="/assets/Hamza_AlSheikh_Resume.pdf"
           target="_blank"
@@ -28,6 +29,7 @@ const Main: FC = () => {
         >
           My Resume
         </a>
+        */}
         <div className="py-4 mt-4 w-full flex justify-around m-auto items-center max-w-[80%] sm:max-w-[60%]">
           <SocialContainer>
             <a
